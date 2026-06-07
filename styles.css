@@ -1,0 +1,20 @@
+.sortable-header {
+  cursor: pointer;
+  user-select: none;
+}
+
+.sortable-header::after {
+  content: ' ⇅';
+  opacity: 0.4;
+  font-size: 0.8em;
+}
+
+.sortable-header.sort-asc::after {
+  content: ' ↑';
+  opacity: 1;
+}
+
+.sortable-header.sort-desc::after {
+  content: ' ↓';
+  opacity: 1;
+}

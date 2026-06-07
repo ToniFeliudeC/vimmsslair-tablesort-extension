@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Vimm's Lair Table Sort",
+  "version": "1.0",
+  "description": "Makes ROM listing tables on Vimm's Lair sortable by column",
+  "content_scripts": [
+    {
+      "matches": ["*://vimm.net/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}
