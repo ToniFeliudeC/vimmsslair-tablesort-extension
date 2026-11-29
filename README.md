@@ -31,10 +31,6 @@ browser API permissions. Its only access is to pages on `vimm.net`. See
 
 ## Installation
 
-### From a store
-
-Store links will be added here once the extension is published.
-
 ### From a release (Chrome, Chromium, Brave, or Edge)
 
 1. Grab `vimm-table-sort-vX.Y.Z.zip` from the latest
@@ -101,7 +97,13 @@ tab.
 When contributing, keep changes focused and test sorting in both directions
 for each supported column.
 
-### Packaging for the stores
+<details>
+<summary>Maybe in the browser extension stores in the future?</summary>
+
+<br>
+
+The extension is not on any store yet, but it is ready to be submitted. To
+build the package a store expects:
 
 ```sh
 zip -r vimm-table-sort.zip manifest.json content.js styles.css icons
@@ -109,6 +111,8 @@ zip -r vimm-table-sort.zip manifest.json content.js styles.css icons
 
 Listing copy, permission justifications, and the asset checklist are in
 [docs/store-listing.md](docs/store-listing.md).
+
+</details>
 
 ## License
 
