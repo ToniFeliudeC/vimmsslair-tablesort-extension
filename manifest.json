@@ -1,13 +1,30 @@
 {
   "manifest_version": 3,
-  "name": "Vimm's Lair Table Sort",
-  "version": "1.0",
-  "description": "Makes ROM listing tables on Vimm's Lair sortable by column",
+  "name": "Table Sort for Vimm's Lair (Unofficial)",
+  "short_name": "Vimm Table Sort",
+  "version": "1.1.0",
+  "description": "Click a column heading to sort game listing tables on vimm.net by title, region, version, languages, or rating.",
+  "homepage_url": "https://github.com/ToniFeliudeC/vimmsslair-tablesort-extension",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
   "content_scripts": [
     {
       "matches": ["*://vimm.net/*"],
       "js": ["content.js"],
       "css": ["styles.css"]
     }
-  ]
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "vimm-table-sort@tonifeliudec.github.io",
+      "strict_min_version": "109.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  }
 }
